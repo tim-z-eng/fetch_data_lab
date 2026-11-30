@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react'
 
 const useFetch = (url) => {
     const[data, setData]=useState();
@@ -11,4 +11,4 @@ const useFetch = (url) => {
     return [data];
 }
 
-export default UseFetch
+export default useFetch
